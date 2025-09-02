@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="indexx.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <div class="auth-wrapper">
+            <!-- Header -->
+            <div class="header">
+                <h1>Welcome</h1>
+                <p>Sign in to your account or create a new one</p>
+            </div>
+
+            <!-- Auth Card -->
+            <div class="card">
+                <!-- Tabs Header -->
+                <div class="tabs-header">
+                    <div class="tabs-list">
+                        <button class="sign-in-page"><a href="index.html">Sign In</a></button>
+                        <button class="sign-up-page">Sign Up</button>
+                    </div>
+                </div>
+
+                <!-- Signup Form -->
+                <div class="tab-content" id="signup">
+                    <h2 class="form-title">Create Account</h2>
+                    <p class="form-description">Fill in your details to create a new account</p>
+
+                    <form id="signupForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="signup-firstname">First Name</label>
+                                <input type="text" id="signup-firstname" placeholder="John" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="signup-lastname">Last Name</label>
+                                <input type="text" id="signup-lastname" placeholder="Doe" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="signup-email">Email</label>
+                            <input type="email" id="signup-email" placeholder="john@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="signup-password">Password</label>
+                            <input type="password" id="signup-password" placeholder="Create a strong password" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="signup-confirm">Confirm Password</label>
+                            <input type="password" id="signup-confirm" placeholder="Confirm your password" required>
+                        </div>
+
+                        <button type="submit" class="btn" id="signupBtn">Create Account</button>
+                    </form>
+
+                    <div class="terms-text">
+                        By creating an account, you agree to our 
+                        <a href="#" class="terms-link">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
