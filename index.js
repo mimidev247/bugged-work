@@ -5,48 +5,49 @@ const endPoint = "https://qkm839gx-8000uks1.devtunnels.ms";
 
 
 
-  const submitForm = (e) => {
+const submitForm = (e, email, password) => {
   const data = {
     email: email,
     password: password,
-};
-
-    e.preventDefault();
-    console.log(data)
-   /* fetch((endPoint),{
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-      },
-      body: data,
+  };
+  e.preventDefault();
+  console.log(data);
+  /*
+  fetch(endPoint, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify(data),
+  })
+    .then((response) => {
+      debugger;
+      response.json();
+      console.log("Success:", response);
     })
-      .then((response) => {
-        debugger;
-        response.json(); console.log("Success:", response);})
-    //   .then((data) => {
-    //     console.log("Success:", data);
-    //   })
-      .catch((error) => {
-        console.error("Error  logging in:", error);
-      });  };*/
-};
+    // .then((data) => {
+    //   console.log("Success:", data);
+    // })
+    .catch((error) => {
+      console.error("Error logging in:", error);
+    });
+  */
+}
 
 const holdForm = (e) => {
   e.preventDefault();
   alert("Just Here");
-  // alert("Form Submitted");
   const password = document.getElementById("login-password").value;
   const email = document.getElementById("login-email").value;
 
-
-  {
-    password.length < 8
-      ? alert("Password must be at least 8 characters long")
-      : password.length > 20
-      ? alert("Password must not exceed 20 characters")
-      : submitForm(e);
+  if (password.length < 8) {
+    alert("Password must be at least 8 characters long");
+  } else if (password.length > 20) {
+    alert("Password must not exceed 20 characters");
+  } else {
+    submitForm(e, email, password);
   }
-  };
+};
 
 
 const loginForm = document.getElementById("loginForm").addEventListener("submit", holdForm);
