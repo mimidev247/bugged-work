@@ -1,6 +1,6 @@
 //alert("Hello World");
 
-const endPoint = "https://qkm839gx-8000uks1.devtunnels.ms";
+const endPoint = "https://dummyjson.com/auth/login";
 // add a function to the buton
 
 
@@ -12,26 +12,29 @@ const submitForm = (e, email, password) => {
   };
   e.preventDefault();
   console.log(data);
-  /*
-  fetch(endPoint, {
+  
+  const payLoad =  {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
     },
-    body: JSON.stringify(data),
-  })
+    body: JSON.stringify(data), 
+    credentials: "include"
+  }
+
+  fetch(endPoint, payLoad)
     .then((response) => {
-      debugger;
+    //   debugger;
       response.json();
       console.log("Success:", response);
     })
-    // .then((data) => {
-    //   console.log("Success:", data);
-    // })
+    //  .then((data) => {
+    //    console.log("Success:", data);
+    //  })
     .catch((error) => {
       console.error("Error logging in:", error);
     });
-  */
+  
 }
 
 const holdForm = (e) => {
